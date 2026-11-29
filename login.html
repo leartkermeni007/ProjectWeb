@@ -54,7 +54,7 @@
             <input type="checkbox" name="remember" id="remember-me">
             <span>Remember me</span>
           </label>
-          <a href="#" class="forgot-password">Forgot password?</a>
+          <a href="#forgot-password-dialog" class="forgot-password" id="forgot-password-link" aria-haspopup="dialog">Forgot password?</a>
         </div>
 
         <button class="login-submit" type="submit" name="login">Log In</button>
@@ -62,6 +62,17 @@
     </section>
   </main>
 
+  <dialog class="forgot-password-dialog" id="forgot-password-dialog" aria-labelledby="forgot-password-title">
+    <div class="forgot-password-content">
+      <h2 id="forgot-password-title">Reset your password</h2>
+      <p>Enter your Gmail address to continue.</p>
+      <label for="recovery-email">Gmail address</label>
+      <input type="email" id="recovery-email" name="email" placeholder="name@gmail.com" autocomplete="email">
+      <button class="login-submit dialog-close" type="button">Close</button>
+    </div>
+  </dialog>
+
   <script src="script/script.js" defer></script>
+  <script src="script/login.js" defer></script>
 </body>
 </html>
