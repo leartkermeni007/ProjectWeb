@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#00072d">
+  <title>Login | TaxiGo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="images/webicon.png">
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="style/login.css">
+</head>
+<body class="login-page">
+  <nav class="navbar">
+    <div class="nav-left">
+      <a class="brand" href="index.html" aria-label="TaxiGo home">
+        <span class="brand-mark">T</span>
+        <span>TaxiGo</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+        <li><a class="order-link" href="order.html">Order Taxi</a></li>
+      </ul>
+    </div>
+    <a class="login-link" href="login.html" aria-current="page">Login</a>
+  </nav>
+
+  <main class="login-content">
+    <section class="login-card" aria-labelledby="login-title">
+      <div class="login-heading">
+        <p class="login-eyebrow">WELCOME BACK</p>
+        <h1 id="login-title">Sign in to TaxiGo</h1>
+        <p>Enter your account details to continue.</p>
+      </div>
+
+      <form class="login-form" action="#" method="post">
+        <div class="login-field">
+          <label for="username">Username</label>
+          <input type="text" name="username" id="username" autocomplete="username" required>
+        </div>
+
+        <div class="login-field">
+          <label for="password">Password</label>
+          <input type="password" name="password" id="password" autocomplete="current-password" required>
+        </div>
+
+        <div class="login-options">
+          <label class="remember-option" for="remember-me">
+            <input type="checkbox" name="remember" id="remember-me">
+            <span>Remember me</span>
+          </label>
+          <a href="#" class="forgot-password">Forgot password?</a>
+        </div>
+
+        <button class="login-submit" type="submit" name="login">Log In</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script/script.js" defer></script>
+</body>
+</html>
