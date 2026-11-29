@@ -3,31 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="icon" type="image/x-icon" href="images/webicon.png">
+
     <title>Document</title>
 </head>
 <body>
   <nav class="navbar">
     <div class="nav-left">
-      <a class="brand" href="#" aria-label="TaxiGo home">
+      <a class="brand" href="index.html" aria-label="TaxiGo home">
         <span class="brand-mark">T</span>
         <span>TaxiGo</span>
       </a>
       <ul class="nav-links">
-        <li><a href="#">Home</a></li>
-        <li><a href="#">About Us</a></li>
-        <li><a href="#">Contact Us</a></li>
-        <li><a class="order-link" href="#">Order Taxi</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+        <li><a class="order-link" href="order.html">Order Taxi</a></li>
       </ul>
     </div>
-    <a class="login-link" href="#">Login</a>
+    <a class="login-link" href="login.html">Login</a>
   </nav>
   <div id="home">
     <div class="title">
       <h1>Your ride, your way.</h1>
       <p>Get where you need to go safely, comfortably, and on time.</p>
-      <a class="get-started" href="#">Get Started</a>
+      <a class="get-started" href="login.html">Get Started</a>
     </div>
   </div>
+  <section class="stats-section" aria-labelledby="stats-title">
+    <div class="stats-container">
+      <h2 id="stats-title">TaxiGo by the numbers</h2>
+      <div class="stats-grid">
+        <article class="stat-card">
+          <p class="stat-value"><span class="counter" data-target="12000">0</span><span aria-hidden="true">+</span></p>
+          <p class="stat-label">Platform users</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-value"><span class="counter" data-target="250">0</span><span aria-hidden="true">+</span></p>
+          <p class="stat-label">Taxi partners</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-value"><span class="counter" data-target="5000">0</span><span aria-hidden="true">+</span></p>
+          <p class="stat-label">Customer reviews</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <script src="script/script.js" defer></script>
 </body>
 </html>
