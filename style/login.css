@@ -124,9 +124,49 @@
   background: #303bd8;
 }
 
+.signup-prompt {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  margin-top: 24px;
+  color: #697386;
+  font-size: 13px;
+}
+
+.signup-button {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 20px;
+  border: 1px solid #123499;
+  border-radius: 8px;
+  color: #123499;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.signup-button:hover {
+  background: #123499;
+  color: #fff;
+}
+
+.signup-message {
+  color: #697386;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.signup-message:empty {
+  display: none;
+}
+
 .login-submit:focus-visible,
 .forgot-password:focus-visible,
-.dialog-close:focus-visible {
+.dialog-close:focus-visible,
+.signup-button:focus-visible {
   outline: 3px solid rgba(59, 70, 242, 0.35);
   outline-offset: 3px;
 }
