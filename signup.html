@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#00072d">
+  <title>Sign Up | TaxiGo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="images/webicon.png">
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="style/login.css">
+</head>
+<body class="login-page">
+  <nav class="navbar">
+    <div class="nav-left">
+      <a class="brand" href="index.html" aria-label="TaxiGo home">
+        <span class="brand-mark">T</span>
+        <span>TaxiGo</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+        <li><a class="order-link" href="order.html">Order Taxi</a></li>
+      </ul>
+    </div>
+    <a class="login-link" href="login.html">Login</a>
+  </nav>
+
+  <main class="login-content">
+    <section class="login-card" aria-labelledby="signup-title">
+      <div class="login-heading">
+        <p class="login-eyebrow">JOIN TAXIGO</p>
+        <h1 id="signup-title">Create your account</h1>
+        <p>Sign up to start planning your rides.</p>
+      </div>
+
+      <form class="login-form" id="signup-form">
+        <div class="login-field">
+          <label for="signup-username">Username</label>
+          <input type="text" name="username" id="signup-username" autocomplete="username" required>
+        </div>
+
+        <div class="login-field">
+          <label for="signup-email">Email</label>
+          <input type="email" name="email" id="signup-email" autocomplete="email" required>
+        </div>
+
+        <div class="login-field">
+          <label for="signup-password">Password</label>
+          <input type="password" name="password" id="signup-password" autocomplete="new-password" minlength="8" required>
+        </div>
+
+        <div class="login-field">
+          <label for="confirm-password">Confirm password</label>
+          <input type="password" id="confirm-password" autocomplete="new-password" minlength="8" required>
+        </div>
+
+        <button class="login-submit" type="submit">Create account</button>
+        <p class="signup-message" id="signup-message" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="signup-prompt">
+        <span>Already have an account?</span>
+        <a class="signup-button" href="login.html">Log in</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script/signup.js" defer></script>
+</body>
+</html>
