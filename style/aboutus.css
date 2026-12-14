@@ -1,0 +1,246 @@
+
+.about-hero {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 70px 24px;
+    text-align: center;
+    background:
+        linear-gradient(rgba(0, 7, 45, 0.82), rgba(0, 7, 45, 0.82)),
+        url("../images/map.jpg") center/cover no-repeat;
+}
+
+.about-hero-content {
+    max-width: 750px;
+}
+
+.about-label {
+    display: inline-block;
+    color: #3b46f2;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.about-hero .about-label {
+    color: #aebaff;
+}
+
+.about-hero h1 {
+    color: #fff;
+    font-size: clamp(36px, 5vw, 56px);
+    margin-bottom: 18px;
+}
+
+.about-hero p {
+    color: #e0e5f2;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.about-button {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #123499;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.about-button:hover {
+    background: #3b46f2;
+}
+
+
+.our-story {
+    padding: 85px 24px;
+    background: #fff;
+}
+
+.story-container {
+    width: min(1100px, 100%);
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.story-image img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.story-content h2 {
+    color: #17263c;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.story-content p {
+    color: #687386;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 14px;
+}
+
+
+.mission-section {
+    padding: 75px 24px;
+    background: #f7f8fc;
+}
+
+.mission-container {
+    width: min(1000px, 100%);
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.mission-card {
+    padding: 35px;
+    background: #fff;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(23, 38, 60, 0.05);
+}
+
+.mission-icon {
+    font-size: 35px;
+    margin-bottom: 18px;
+}
+
+.mission-card h3 {
+    color: #17263c;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.mission-card p {
+    color: #687386;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+.why-section {
+    padding: 85px 24px;
+    background: #fff;
+}
+
+.why-container {
+    width: min(1100px, 100%);
+    margin: auto;
+}
+
+.why-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.why-heading h2 {
+    color: #17263c;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.why-heading p {
+    color: #687386;
+    font-size: 15px;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.why-card {
+    padding: 32px 24px;
+    text-align: center;
+    background: #f7f8fc;
+    border: 1px solid #e8ebf2;
+    border-radius: 14px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.why-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(23, 38, 60, 0.08);
+}
+
+.why-icon {
+    font-size: 32px;
+}
+
+.why-card h3 {
+    color: #17263c;
+    font-size: 19px;
+    margin: 15px 0 10px;
+}
+
+.why-card p {
+    color: #687386;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+.about-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px clamp(20px, 7vw, 100px);
+    background: #00072d;
+    color: #fff;
+    font-size: 14px;
+}
+
+.about-footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.about-footer a:hover {
+    color: #aebaff;
+}
+
+
+@media (max-width: 720px) {
+
+    .about-hero {
+        min-height: 380px;
+    }
+
+    .story-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .story-image img {
+        height: 260px;
+    }
+
+    .mission-container {
+        grid-template-columns: 1fr;
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-footer {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+}
