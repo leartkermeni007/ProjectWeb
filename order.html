@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#00072d">
+  <title>Order a Taxi | TaxiGo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="images/webicon.png">
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="style/order.css">
+</head>
+<body class="order-page">
+  <nav class="navbar">
+    <div class="nav-left">
+      <a class="brand" href="index.html" aria-label="TaxiGo home">
+        <span class="brand-mark">T</span>
+        <span>TaxiGo</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+        <li><a class="order-link" href="order.html" aria-current="page">Order Taxi</a></li>
+      </ul>
+    </div>
+    <a class="login-link" href="login.html">Login</a>
+  </nav>
+
+  <main class="order-main">
+    <header class="order-heading">
+      <p class="order-eyebrow">YOUR RIDE IS A FEW CLICKS AWAY</p>
+      <h1>Book your taxi</h1>
+      <p>Choose your pickup and destination to plan your ride.</p>
+    </header>
+
+    <div class="booking-layout">
+      <section class="booking-card" aria-labelledby="trip-details-title">
+        <h2 id="trip-details-title">Trip details</h2>
+        <form class="booking-form" id="booking-form">
+          <div class="booking-field">
+            <label for="pickup">Pickup location</label>
+            <input id="pickup" name="pickup" type="text" placeholder="Enter pickup address" autocomplete="street-address" required>
+            <button class="location-button" id="use-location" type="button">Use my location</button>
+          </div>
+
+          <div class="booking-field">
+            <label for="destination">Destination</label>
+            <input id="destination" name="destination" type="text" placeholder="Where are you going?" required>
+          </div>
+
+          <div class="booking-row">
+            <div class="booking-field">
+              <label for="ride-date">Date</label>
+              <input id="ride-date" name="date" type="date" required>
+            </div>
+            <div class="booking-field">
+              <label for="ride-time">Time</label>
+              <input id="ride-time" name="time" type="time" required>
+            </div>
+          </div>
+
+          <fieldset class="ride-options">
+            <legend>Choose your ride</legend>
+            <label class="ride-option">
+              <input type="radio" name="ride" value="Standard" checked>
+              <span class="ride-option-copy"><strong>Standard</strong><small>Everyday comfort</small></span>
+              <span class="ride-price">1-3 people</span>
+            </label>
+            <label class="ride-option">
+              <input type="radio" name="ride" value="XL">
+              <span class="ride-option-copy"><strong>Taxi XL</strong><small>Extra room for groups</small></span>
+              <span class="ride-price">1-6 people</span>
+            </label>
+          </fieldset>
+
+          <button class="booking-submit" type="submit">Find a taxi</button>
+          <p class="booking-message" id="booking-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="map-card" aria-labelledby="map-title">
+        <div class="map-heading">
+          <div>
+            <h2 id="map-title">Your area</h2>
+            <p>Explore the map and plan your pickup.</p>
+          </div>
+          <span class="map-badge">LIVE MAP</span>
+        </div>
+        <iframe
+          class="booking-map"
+          id="booking-map"
+          title="Interactive map centered on Prishtina"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=21.11%2C42.62%2C21.24%2C42.72&amp;layer=mapnik&amp;marker=42.6629%2C21.1655"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <p class="map-note">Map opens centered on Prishtina. Use “Use my location” to center it on your current location.</p>
+      </section>
+    </div>
+  </main>
+
+  <script src="script/order.js" defer></script>
+</body>
+</html>
