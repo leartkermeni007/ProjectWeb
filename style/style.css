@@ -317,6 +317,24 @@
     font-size: 14px;
     line-height: 1.7;
 }
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px clamp(20px, 7vw, 100px);
+    background: #00072d;
+    color: #fff;
+    font-size: 14px;
+}
+
+.footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #aebaff;
+}
 
 @media only screen and (max-width: 720px) {
     .how-it-works {
@@ -330,5 +348,10 @@
 
     .how-heading {
         margin-bottom: 35px;
+    }
+      .footer {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
     }
 }

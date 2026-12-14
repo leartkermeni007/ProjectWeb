@@ -195,24 +195,6 @@
 }
 
 
-.about-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 25px clamp(20px, 7vw, 100px);
-    background: #00072d;
-    color: #fff;
-    font-size: 14px;
-}
-
-.about-footer a {
-    color: #fff;
-    text-decoration: none;
-}
-
-.about-footer a:hover {
-    color: #aebaff;
-}
 
 
 @media (max-width: 720px) {
@@ -238,9 +220,5 @@
         grid-template-columns: 1fr;
     }
 
-    .about-footer {
-        flex-direction: column;
-        gap: 12px;
-        text-align: center;
-    }
+
 }
