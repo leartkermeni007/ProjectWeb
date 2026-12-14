@@ -6,6 +6,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css">
     <link rel="stylesheet" href="style/style.css">
     <link rel="stylesheet" href="style/contactus.css">
     <link rel="icon" type="image/x-icon" href="images/webicon.png">  
@@ -52,7 +53,7 @@
             </div>
 
             <div class="contact-info-card">
-                <div class="contact-info-icon">✉️</div>
+                <div class="contact-info-icon"><i class="fi fi-rr-envelope" aria-hidden="true"></i></div>
                 <div>
                     <h3>Email Support</h3>
                     <p>For general questions and assistance.</p>
@@ -60,7 +61,7 @@
             </div>
 
             <div class="contact-info-card">
-                <div class="contact-info-icon">🚕</div>
+                <div class="contact-info-icon"><i class="fi fi-rr-taxi" aria-hidden="true"></i></div>
                 <div>
                     <h3>Booking Assistance</h3>
                     <p>Need help with your taxi reservation?</p>
@@ -68,7 +69,7 @@
             </div>
 
             <div class="contact-info-card">
-                <div class="contact-info-icon">💬</div>
+                <div class="contact-info-icon"><i class="fi fi-rr-comment" aria-hidden="true"></i></div>
                 <div>
                     <h3>Feedback</h3>
                     <p>Your suggestions help us improve TaxiGo.</p>
@@ -84,7 +85,7 @@
                 Fill out the form below and let us know how we can help.
             </p>
 
-            <form id="contactForm" action="#" method="POST">
+            <form id="contactForm">
 
                 <div class="form-row">
 
@@ -119,6 +120,7 @@
                 <button type="submit" class="send-message-btn">
                     Send Message →
                 </button>
+                <p id="contactStatus" class="form-status" role="status" aria-live="polite"></p>
 
             </form>
 
@@ -131,6 +133,7 @@
         <a href="index.html">Back to Home</a>
     </footer>
 
-    
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script/contactus.js"></script>
 </body>
 </html>
